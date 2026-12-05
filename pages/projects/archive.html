@@ -1,5 +1,5 @@
 <title>Archive — Projects — Yurii Voievodin</title>
-<meta name="description" content="Earlier projects, kept for history: iOS apps from App Dev Academy, websites from my PHP years at bvblogic, and a few open-source Swift libraries.">
+<meta name="description" content="Earlier projects, kept for history: the My University schedule app and its server, iOS apps from App Dev Academy, websites from my PHP years at bvblogic, and a few open-source Swift libraries.">
 <meta name="sitemap" content="0.4 yearly">
 
 <div class="width-4xl">
@@ -8,6 +8,30 @@
     <h1 class="page-title project-title">Archive</h1>
     <p class="accent-text project-summary">Earlier projects, kept here for history.</p>
   </div>
+
+  <section class="archive-group">
+    <h2 class="section-heading section-heading-md archive-heading">My University<span class="project-date">2017 – 2024</span></h2>
+    <div class="archive-list">
+      <article class="panel archive-card">
+        <div class="project-meta"><span class="project-date">November 2017 – June 2023</span><div class="tag-row"><span class="tag tag-accent tag-sm">iOS</span></div></div>
+        <h3 class="archive-title">My University</h3>
+        <p>Class schedules of Ukrainian universities on iPhone: students and teachers find a group, a teacher or a classroom, keep it in favorites, share it and read it offline. Native frameworks only, in English and Ukrainian.</p>
+        <p class="archive-tech">Swift · UIKit · SwiftUI · Combine · Core Data · MetricKit</p>
+        <p><a class="accent-link" href="https://github.com/university-my/ios">GitHub</a></p>
+        {{ gallery archive-myuniversity tall }}
+        <img src="/projects/MyUniversity/myuniversity-universities.jpg" alt="My University — choosing a university" width="600" height="1300">
+        <img src="/projects/MyUniversity/myuniversity-schedule.jpg" alt="My University — a group's classes for the day" width="600" height="1300">
+        {{ end }}
+      </article>
+      <article class="panel archive-card">
+        <div class="project-meta"><span class="project-date">December 2018 – January 2024</span><div class="tag-row"><span class="tag tag-accent tag-sm">Backend</span></div></div>
+        <h3 class="archive-title">My University Server</h3>
+        <p>Backend for the app: imports class schedules from 34+ Ukrainian universities through per-university import services and scheduled background jobs, serves them through a REST API, and keeps the data in an admin dashboard with role-based access.</p>
+        <p class="archive-tech">Ruby on Rails · PostgreSQL · ActiveAdmin · Devise · Pundit · Hotwire</p>
+        <p><a class="accent-link" href="https://github.com/university-my/server-rails">GitHub</a></p>
+      </article>
+    </div>
+  </section>
 
   <section class="archive-group">
     <h2 class="section-heading section-heading-md archive-heading">App Dev Academy<span class="project-date">2016 – 2020</span></h2>
