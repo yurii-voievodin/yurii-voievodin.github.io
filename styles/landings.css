@@ -163,9 +163,7 @@
   box-shadow: var(--shadow-lg);
 }
 .wf-trailer:has(.wf-trailer-tab-mac :checked) .wf-trailer-frame-mac,
-.wf-trailer:has(.wf-trailer-tab-iphone :checked) .wf-trailer-frame-iphone,
-.wf-trailer:has(.wf-trailer-tab-ipad :checked) .wf-trailer-frame-ipad { display: block; }
+.wf-trailer:has(.wf-trailer-tab-iphone :checked) .wf-trailer-frame-iphone { display: block; }
 .wf-trailer-frame-mac { aspect-ratio: 1920 / 1080; }
 .wf-trailer-frame-iphone { aspect-ratio: 1920 / 886; }
-.wf-trailer-frame-ipad { aspect-ratio: 1600 / 1200; }
 .wf-trailer-frame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
