@@ -306,14 +306,16 @@ html:has(.lightbox:target) { overflow: hidden; }
 .lightbox img { width: auto; max-width: 90vw; max-height: 80vh; object-fit: contain; }
 .lightbox figcaption {
   position: absolute;
-  inset: auto 0 0;
-  padding: 1.5rem;
-  background: linear-gradient(to top, rgb(0 0 0 / 0.8), transparent);
+  inset: auto 0.75rem 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background: rgb(0 0 0 / 0.6);
+  backdrop-filter: blur(12px);
   color: white;
   font-weight: 500;
 }
 .lightbox figcaption strong { display: block; margin-bottom: 0.25rem; font-weight: 500; }
-.lightbox-text { display: block; color: var(--zinc-300); font-size: 0.875rem; font-weight: 400; }
+.lightbox-text { display: block; color: rgb(255 255 255 / 0.9); font-size: 0.9375rem; line-height: 1.375rem; font-weight: 400; }
 .lightbox-close, .lightbox-prev, .lightbox-next {
   position: absolute;
   z-index: 10;
