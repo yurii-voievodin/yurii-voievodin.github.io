@@ -1,0 +1,68 @@
+<title>Chronograph — Projects — Yurii Voievodin</title>
+<meta name="description" content="Pomodoro timer and task management app for iPhone, iPad and Mac, with cross-device sync and one Swift codebase for iOS and macOS.">
+<meta name="image" content="/projects/Chronograph/tile.jpg">
+<meta name="date" content="2016">
+<meta name="sitemap" content="0.5 monthly">
+
+<div class="width-4xl">
+  {{ include project-header-commercial }}
+  <div class="project-intro">
+    <h1 class="page-title project-title">Chronograph</h1>
+    <p class="accent-text project-summary">Pomodoro timer and task management app for iPhone, iPad and Mac, with cross-device sync and one Swift codebase for iOS and macOS.</p>
+  </div>
+  <nav class="project-pager" aria-label="Project navigation"><a href="/projects/commercial/coachnow/">{{ icon ArrowLeft 18 }}<span><small>Newer</small>CoachNow</span></a><a class="project-pager-older" href="/projects/commercial/sumdu/"><span><small>Older</small>SumDU</span>{{ icon ArrowRight 18 }}</a></nav>
+  <article class="panel panel-clip panel-responsive project-card">
+    <div class="project-meta">
+      <span class="project-date">{{ date }}</span>
+      <div class="tag-row"><span class="tag tag-accent tag-sm">Productivity</span><span class="tag tag-accent tag-sm">iOS</span><span class="tag tag-accent tag-sm">macOS</span></div>
+    </div>
+<div class="project-columns">
+<div class="project-body">
+<p><strong>Chronograph</strong> — in-house Pomodoro timer and task management app (App Dev Academy) that tracks work intervals with configurable work/break cycles, manages tasks with due dates, and syncs data across devices. One project for <a class="accent-link" href="https://apps.apple.com/app/chronograph/id1281918814">iPhone and iPad</a> and <a class="accent-link" href="https://apps.apple.com/app/chronograph-my-productivity/id1316023026?mt=12">Mac</a>: both apps share the models, networking, storage and sync, and differ only in their interface.</p>
+<p class="project-label">Technical info:</p>
+<ul class="bullets">
+  <li>Written in <strong>Swift</strong> — one codebase for iOS and macOS (~164 shared + platform-specific source files): models, networking, Core Data, state machines, managers, and helpers are shared, with platform code behind <code class="project-code-plain">#if os(macOS)</code> guards</li>
+  <li>Custom generic <code>StateMachine&lt;T&gt;</code> for timer state transitions — Pomodoro cycles (work → short break → long break) with <code>willChangeState</code>/<code>didChangeState</code> callbacks</li>
+  <li><strong>Core Data</strong> persistence — <code>Task</code> and <code>Interval</code> entities with soft deletion and local change tracking for sync</li>
+  <li><strong>Alamofire</strong> networking with Router enum pattern — API clients for auth, tasks, intervals, users, and subscriptions</li>
+  <li><strong>SynchronizationManager</strong> — bi-directional sync with backend, queued export/import, periodic background sync with concurrency guards</li>
+  <li><strong>Facebook SDK</strong> + email/password auth; <strong>SAMKeychain</strong> for token storage</li>
+  <li><strong>In-App Subscriptions</strong> (StoreKit) with server-side receipt validation; <strong>Firebase</strong> analytics; <strong>Fabric/Crashlytics</strong></li>
+</ul>
+<p class="project-label">iOS and iPadOS:</p>
+<ul class="bullets">
+  <li>Storyboard-based <strong>UIKit</strong>; universal app for <strong>iPhone + iPad</strong>, deployment target <strong>iOS 10.0+</strong></li>
+  <li><strong>Charts</strong> library for statistics visualization</li>
+  <li>Local notifications with smart scheduling — generates future notification chains based on current Pomodoro state</li>
+</ul>
+<p class="project-label">macOS:</p>
+<ul class="bullets">
+  <li><strong>Cocoa/AppKit</strong> with <code>NSWindowController</code>-based navigation and Storyboards, deployment target <strong>macOS 10.14+</strong></li>
+  <li>Custom <code>MacAnalogClockView</code> and <code>MacDigitalClockView</code> — native AppKit timer rendering</li>
+  <li>Statistics screen built with <strong>SwiftUI</strong> — embedded in the Cocoa app</li>
+</ul>
+<hr>
+<p class="accent-text project-label">My role:</p>
+<ul class="bullets">
+  <li>Design app architecture and build both apps from scratch</li>
+  <li>Design Core Data schema and implement bi-directional sync with REST API</li>
+  <li>Implement shared codebase and manage third-party dependencies across iOS and macOS</li>
+  <li>Build custom analog/digital clock and timer UI components on both platforms</li>
+  <li>iPad version of the app; statistics screen in SwiftUI on macOS</li>
+  <li>Integration of analytics and In-App Subscriptions</li>
+</ul>
+</div>
+<div class="project-shots">
+{{ gallery chronograph-shots tall }}
+<img src="/projects/Chronograph/ch-ios-timer.png" alt="Chronograph on iPhone — timer" width="882" height="1528">
+<img src="/projects/Chronograph/ch-ios-pomodoro.png" alt="Chronograph on iPhone — Pomodoro" width="882" height="1528">
+<img src="/projects/Chronograph/ch-mac-timer.png" alt="Chronograph on Mac — timer" width="680" height="980">
+<img src="/projects/Chronograph/ch-mac-pomodoro.png" alt="Chronograph on Mac — Pomodoro" width="680" height="980">
+<img src="/projects/Chronograph/ch-ios-tasks.png" alt="Chronograph on iPhone — tasks" width="882" height="1528">
+<img src="/projects/Chronograph/ch-ios-stats.png" alt="Chronograph on iPhone — statistics" width="882" height="1528">
+<img src="/projects/Chronograph/ch-ios-settings.png" alt="Chronograph on iPhone — settings" width="882" height="1528">
+{{ end }}
+</div>
+</div>
+  </article>
+</div>

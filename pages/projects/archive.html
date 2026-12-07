@@ -1,13 +1,30 @@
 <title>Archive — Projects — Yurii Voievodin</title>
-<meta name="description" content="Earlier projects, kept for history: the My University schedule app and its server, iOS apps from App Dev Academy, websites from my PHP years at bvblogic, and a few open-source Swift libraries.">
+<meta name="description" content="Projects that are no longer in active development, kept for the record: the VistaPrint iOS app, the My University schedule app and its server, iOS apps from App Dev Academy including PROVEIT, websites from my PHP years at bvblogic (now SoloWay Tech), and a few open-source Swift libraries.">
 <meta name="sitemap" content="0.4 yearly">
 
 <div class="width-4xl">
   {{ include project-header-archive }}
   <div class="project-intro">
     <h1 class="page-title project-title">Archive</h1>
-    <p class="accent-text project-summary">Earlier projects, kept here for history.</p>
+    <p class="accent-text project-summary">Projects that are no longer in active development, kept here for the record.</p>
   </div>
+
+  <section class="archive-group" id="vistaprint">
+    <h2 class="section-heading section-heading-md archive-heading"><a class="archive-heading-link" href="https://vista.com">Vista</a><span class="project-date">2023 – 2025</span></h2>
+    <div class="archive-list">
+      <article class="panel archive-card">
+        <div class="project-meta"><span class="project-date">August 2023 – December 2025</span><div class="tag-row"><span class="tag tag-accent tag-sm">iOS</span></div></div>
+        <h3 class="archive-title">VistaPrint</h3>
+        <p>E-commerce app for ordering custom printed products: browse the catalog, customize a design in the built-in editor and place an order. I built the product page with its image gallery, pricing and size, quantity and material pickers, image editing in the design editor (replace, crop, hue, saturation and lightness, filters, color extraction) and the account screen, and covered core modules with unit tests.</p>
+        <p class="archive-tech">Swift · UIKit · SwiftUI · Core Data · CocoaPods · Firebase · Segment · Fastlane</p>
+        <p><a class="accent-link" href="https://www.vistaprint.com">Website</a></p>
+        {{ gallery archive-vistaprint tall }}
+        <img src="/projects/VistaPrint/vistaprint-product.jpg" alt="VistaPrint — a product page" width="600" height="1304">
+        <img src="/projects/VistaPrint/vistaprint-editor.jpg" alt="VistaPrint — editing an image in the design editor" width="600" height="1304">
+        {{ end }}
+      </article>
+    </div>
+  </section>
 
   <section class="archive-group">
     <h2 class="section-heading section-heading-md archive-heading">My University<span class="project-date">2017 – 2024</span></h2>
@@ -34,7 +51,7 @@
   </section>
 
   <section class="archive-group">
-    <h2 class="section-heading section-heading-md archive-heading">App Dev Academy<span class="project-date">2016 – 2020</span></h2>
+    <h2 class="section-heading section-heading-md archive-heading"><a class="archive-heading-link" href="https://www.appdev.academy">App Dev Academy</a><span class="project-date">2016 – 2020</span></h2>
     <div class="archive-list">
       <article class="panel archive-card">
         <div class="project-meta"><span class="project-date">March – April 2020</span><div class="tag-row"><span class="tag tag-accent tag-sm">iOS</span></div></div>
@@ -63,10 +80,30 @@
         <p class="archive-tech">Swift · Core Data · Alamofire · Google Maps · Facebook Login</p>
       </article>
       <article class="panel archive-card">
+        <div class="project-meta"><span class="project-date">June 2019</span><div class="tag-row"><span class="tag tag-accent tag-sm">iOS</span></div></div>
+        <h3 class="archive-title">Look Up</h3>
+        <p>Shopping assistant for Saudi Arabia: search for products, compare prices across stores, keep receipts and share shopping lists. Sign-in with a phone number, and stores filtered by distance.</p>
+        <p class="archive-tech">Swift · UIKit · Alamofire · Core Location · Keychain</p>
+        {{ gallery archive-lookup tall }}
+        <img src="/projects/LookUp/lookup-search.png" alt="Look Up — search results with prices" width="600" height="963">
+        <img src="/projects/LookUp/lookup-list.png" alt="Look Up — a shopping list" width="600" height="963">
+        {{ end }}
+      </article>
+      <article class="panel archive-card">
         <div class="project-meta"><span class="project-date">April – November 2019</span><div class="tag-row"><span class="tag tag-accent tag-sm">iOS SDK</span></div></div>
         <h3 class="archive-title">ProveItSDK</h3>
         <p>iOS SDK for the PROVEIT SaaS platform, distributed through CocoaPods with an example app: sign-in with Facebook, location and age checks, deposits, head-to-head games, daily and blitz tournaments with leaderboards.</p>
         <p class="archive-tech">Swift · CocoaPods · REST API</p>
+      </article>
+      <article class="panel archive-card">
+        <div class="project-meta"><span class="project-date">March 2019</span><div class="tag-row"><span class="tag tag-accent tag-sm">iOS</span></div></div>
+        <h3 class="archive-title">Solitaire (Classic)</h3>
+        <p>Solitaire for cash prizes on the PROVEIT platform: tournaments, head-to-head matches and daily challenges. I designed the architecture and built the app from scratch, with its own card engine (undo, scoring with time bonuses, saved games) and the encrypted networking layer.</p>
+        <p class="archive-tech">Swift · UIKit · Core Animation · Alamofire · StoreKit · AdMob</p>
+        {{ gallery archive-solitaire tall }}
+        <img src="/projects/Solitaire/solitaire-game.png" alt="Solitaire — a game in progress" width="600" height="966">
+        <img src="/projects/Solitaire/solitaire-funds.png" alt="Solitaire — adding funds" width="600" height="966">
+        {{ end }}
       </article>
       <article class="panel archive-card">
         <div class="project-meta"><span class="project-date">Released October 2019</span><div class="tag-row"><span class="tag tag-accent tag-sm">iOS</span></div></div>
@@ -77,6 +114,16 @@
         {{ gallery archive-mywords tall }}
         <img src="/projects/MyWords/mywords-list.jpg" alt="My Words — the word list" width="600" height="1300">
         <img src="/projects/MyWords/mywords-card.jpg" alt="My Words — studying with flashcards" width="600" height="1300">
+        {{ end }}
+      </article>
+      <article class="panel archive-card">
+        <div class="project-meta"><span class="project-date">March 2017</span><div class="tag-row"><span class="tag tag-accent tag-sm">iOS</span></div></div>
+        <h3 class="archive-title">PROVEIT</h3>
+        <p>Real-money gaming platform: trivia, head-to-head challenges, daily tournaments and eight skill-based arcade games such as Solitaire, Tetris and Flappy Bird, played for cash prizes. Featured in <a class="accent-link" href="https://techcrunch.com/2018/06/18/proveit-trivia">TechCrunch</a>. I designed the architecture and built the app from scratch: the AES-encrypted networking layer, the arcade games with tournaments and matchmaking, and real-money payments through In-App Purchases and withdrawals.</p>
+        <p class="archive-tech">Swift · UIKit · SpriteKit · Alamofire · RNCryptor · StoreKit · Facebook Login</p>
+        {{ gallery archive-proveit tall }}
+        <img src="/projects/Proveit/proveit-home.png" alt="PROVEIT — challenges and games" width="600" height="1232">
+        <img src="/projects/Proveit/proveit-win.png" alt="PROVEIT — a won head-to-head game" width="600" height="1232">
         {{ end }}
       </article>
       <article class="panel archive-card">
@@ -125,7 +172,7 @@
   </section>
 
   <section class="archive-group">
-    <h2 class="section-heading section-heading-md archive-heading">bvblogic<span class="project-date">2012 – 2016</span></h2>
+    <h2 class="section-heading section-heading-md archive-heading"><span><a class="archive-heading-link" href="https://soloway.tech">SoloWay Tech</a> <span class="archive-heading-note">(formerly bvblogic)</span></span><span class="project-date">2012 – 2016</span></h2>
     <div class="archive-list">
       <article class="panel archive-card">
         <div class="project-meta"><div class="tag-row"><span class="tag tag-accent tag-sm">Web</span></div></div>
@@ -155,12 +202,12 @@
   </section>
 
   <section class="archive-group">
-    <h2 class="section-heading section-heading-md archive-heading">Sumy State University<span class="project-date">2011 – 2012</span></h2>
+    <h2 class="section-heading section-heading-md archive-heading"><a class="archive-heading-link" href="https://int.sumdu.edu.ua/en/">Sumy State University</a><span class="project-date">2011 – 2012</span></h2>
     <div class="archive-list">
       <article class="panel archive-card">
         <div class="project-meta"><div class="tag-row"><span class="tag tag-accent tag-sm">Java</span></div></div>
-        <h3 class="archive-title">Training simulators</h3>
-        <p>Training apps for distance-learning students at the university's Laboratory of Distance Learning, built on the laboratory's own framework.</p>
+        <h3 class="archive-title">Educational simulators</h3>
+        <p>Interactive simulators in Java for distance-learning students at the university's Laboratory of Distance Learning, where students explored and practised the formulas from their courses. Built on the laboratory's own framework.</p>
       </article>
     </div>
   </section>
