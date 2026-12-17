@@ -54,7 +54,7 @@ A gallery is one `<img>` per photo between `{{ gallery id kind }}` and `{{ end }
 ```html
 {{ gallery hooh-shots tall }}
 <img src="/projects/Hooh/hooh-chat.png" alt="Hooh AI Chat — retrieving invoices" width="922" height="2000">
-<img src="/projects/Hooh/hooh-pdf-signing.png" alt="Hooh PDF editor — signing a contract" width="922" height="2000">
+<img src="/projects/Hooh/hooh-chat-dark.png" alt="Hooh AI Chat, dark mode" width="922" height="2000">
 {{ end }}
 ```
 
