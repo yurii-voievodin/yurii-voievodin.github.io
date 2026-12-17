@@ -8,6 +8,11 @@ LEFTOVER = re.compile(r"<!--\s*(include|slot|icon|gallery):|<!--\s*/gallery\b|\{
 CLOSE_FRAGMENT = "_"
 
 
+def srcset_urls(srcset):
+    """The URL of each candidate in a srcset value, without its width or density."""
+    return [candidate.split()[0] for candidate in (srcset or "").split(",") if candidate.strip()]
+
+
 class Scan(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -31,6 +36,7 @@ class Scan(HTMLParser):
         for name in ("href", "src", "poster"):
             if attrs.get(name):
                 self.urls.append(attrs[name])
+        self.urls += srcset_urls(attrs.get("srcset"))
         if tag == "meta" and attrs.get("property") == "og:image":
             self.urls.append(attrs["content"])
         if tag not in VOID:

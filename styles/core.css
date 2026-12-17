@@ -1,5 +1,40 @@
-.home-hero { padding-top: 4rem; }
-@media (min-width: 768px) { .home-hero { padding-top: 6rem; } }
+.home {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: max(30rem, 75svh);
+  color-scheme: dark;
+  --zinc-100: #f4f4f5;
+  --zinc-200: #e4e4e7;
+  --zinc-300: #e4e4e7;
+  --accent: #ffffff;
+  --accent-hover: #ffffff;
+  --accent-fill: #f4f4f5;
+  --bg: #0a0a0a;
+  --surface-control: rgb(255 255 255 / 0.14);
+  --border-strong: rgb(255 255 255 / 0.3);
+  --rail: rgb(255 255 255 / 0.5);
+  --hover-brightness: 1.25;
+}
+@media (min-width: 768px) { .home { min-height: 34rem; } }
+.home + .site-footer { margin-top: 0; }
+.home-backdrop { position: absolute; inset: 0; z-index: -1; }
+.home-backdrop img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
+.home-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(to top, rgb(0 0 0 / 0.8), rgb(0 0 0 / 0.55) 45%, rgb(0 0 0 / 0.2) 75%, rgb(0 0 0 / 0));
+}
+@media (min-width: 768px) {
+  .home-backdrop::after { background-image: linear-gradient(to top, rgb(0 0 0 / 0.75), rgb(0 0 0 / 0.5) 35%, rgb(0 0 0 / 0.1) 70%, rgb(0 0 0 / 0)); }
+}
+.home-hero { padding-block: 4rem 3rem; text-shadow: 0 1px 12px rgb(0 0 0 / 0.35); }
+@media (min-width: 768px) { .home-hero { padding-block: 5rem 3.5rem; } }
+.home .btn { text-shadow: none; }
+.home .btn-secondary { backdrop-filter: blur(8px); }
 .home-title { margin-bottom: 1rem; font-size: 2.5rem; line-height: 1.15; font-weight: 700; }
 @media (min-width: 640px) { .home-title { font-size: 3rem; } }
 @media (min-width: 768px) { .home-title { font-size: 3.5rem; } }
